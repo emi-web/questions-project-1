@@ -1,0 +1,147 @@
+body {
+  background-image: url("./assets/images/popMusic\ .jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  align-items: center;
+  height: 100vh;
+  width: 100vw;
+  padding: 0;
+  margin: 0;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.header {
+  background-color: rgb(227, 236, 236);
+  color: rgb(8, 8, 8);
+  text-align: center;
+  font-size: 5vh;
+}
+
+.game-rules-btn {
+  position: absolute;
+  top: 90%;
+  right: 5px;
+  font-weight: bolder;
+  font-size: 150%;
+  font-weight: bolder;
+  text-align: center;
+  background-color: rgb(226, 224, 230);
+  border: 15px solid lightblue;
+}
+
+.container {
+  height: fit-content;
+  width: 90%;
+  max-width: 600px;
+  border-radius: 50px;
+  background-color: rgb(249, 248, 250);
+  box-shadow: 0 0 10px 2px;
+  padding: 30px;
+  text-align: center;
+  font-weight: 600;
+  font-size: 1.5em;
+}
+
+.btn-grid {
+  display: grid;
+  grid-template-rows: repeat(2, 1fr);
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  margin: 10px 0;
+  margin-top: 20px;
+}
+
+.btn {
+  background-color: lightblue;
+  border: 2px solid #000;
+  border-radius: 6px;
+  box-shadow: 0 0 5px 1px;
+  padding: 10px;
+  font-weight: bolder;
+  color: black;
+}
+
+#answer-buttons button {
+  padding: 2em;
+  font-size: 1rem;
+}
+
+.btn.correct {
+  background-color: rgb(229, 235, 229);
+  border-color: green;
+}
+
+.btn.wrong {
+  background-color: pink;
+  border-color: red;
+}
+
+.btn:hover {
+  border-color: black;
+  cursor: pointer;
+}
+
+.disbtn {
+  pointer-events: none;
+}
+
+.btn:not(.nohover):hover {
+  border-color: black;
+  cursor: pointer;
+}
+
+.Play-btn,
+.next-btn {
+  font-size: 1.5rem;
+  font-weight: bold;
+  padding: 10px 20px;
+}
+
+.controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.score-area {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  text-align: center;
+  font-size: 80%;
+}
+
+.hide {
+  display: none;
+}
+
+.Playquiz {
+  color: whitesmoke;
+  text-align: center;
+  font-size: 10vh;
+}
+
+/* Media query for tablets and smaller */
+@media screen and (max-width: 768px) {
+  .container {
+    height: fit-content;
+    width: fit-content;
+    max-width: 90%;
+  }
+
+  #answer-buttons button {
+    padding: 1em;
+  }
+
+  .header {
+    font-size: 3vh;
+  }
+
+  .rules {
+    top: 75%;
+  }
+}

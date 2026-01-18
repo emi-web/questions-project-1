@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="author" content="Fun Pop music game for fans" />
+    <meta name="keywords" content="Pop music Quiz, Pop music, Quiz" />
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/icons8-pop-music-32.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="16x16"
+      href="./assets/images/icons8-pop-music-16.png"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+    <title>Pop Music Quiz</title>
+  </head>
+
+  <body>
+    <header>
+      <h1 class="header">The most funny questions game about Pop music</h1>
+    </header>
+
+    <main>
+      <!-- Rules button -->
+      <button data-open-modal class="game-rules-btn">How to play?</button>
+
+      <dialog data-modal>
+        <div>
+          <h2>Game rules</h2>
+          <p>1 point for each correct answer</p>
+          <p>10 questions per game</p>
+          <p>Try again as many times as you want</p>
+        </div>
+        <button data-close-modal>Close</button>
+      </dialog>
+
+      <!-- Game container -->
+      <section class="container">
+        <div id="question-container" class="hide">
+          <h3 id="question"></h3>
+          <div id="answer-buttons" class="btn-grid"></div>
+        </div>
+
+        <div class="controls">
+          <button id="Play-btn" class="btn">Play</button>
+          <button id="next-btn" class="btn hide">Next</button>
+        </div>
+
+        <div class="score-area hide" id="scorearea">
+          <p id="score">Score: 0</p>
+          <div id="question-count">Questions left: 10</div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="play-quiz">Play game</footer>
+
+    <script src="./assets/java/script.js"></script>
+    <script src="./assets/java/questions.js"></script>
+  </body>
+</html>
